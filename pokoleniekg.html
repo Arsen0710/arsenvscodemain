@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokolenie</title>
+    <style>
+        @font-face {
+            font-family: 'Intro';
+            src: url('intro.woff2');
+        }
+
+        * {
+            font-family: 'Verdana';
+        }
+
+        body {
+            background-color: #f5f9ff;
+            margin: 0;
+            padding: 0;
+        }
+
+        .mainfirst {
+            padding: 3rem 0 3rem 0;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+
+        }
+
+        #link {
+            display: flex;
+            flex-direction: row;
+            list-style: none;
+            gap: 3rem;
+        }
+
+        .links {
+            font-size: 16px;
+            font-weight: 400;
+            color: #808080;
+            text-decoration: none;
+        }
+
+        .login {
+            display: flex;
+            font-size: 16px;
+            font-weight: 600;
+            color: #ffff;
+            background-color: #3275d9;
+            padding: 1rem 4.4rem;
+            border-radius: 41px;
+            text-decoration: none;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .login:hover {
+            background-color: #2964be;
+        }
+
+        .afterheader {
+            display: flex;
+
+        }
+
+        .h1 {
+            font-size: 64px !important;
+            font-weight: 700;
+            color: #3275d9;
+            font-family: 'Intro';
+        }
+
+        .programmingforkids {
+            font-size: 96px !important;
+            font-family: 'Intro';
+        }
+
+        .courses {
+            color: #606060;
+        }
+
+        .twoinweek {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #99b9ff;
+            margin-top: 60px;
+            font-family: 'Intro';
+
+        }
+
+        .iwannalearn {
+            margin-top: 40px;
+            font-size: 24px;
+            padding: 28px 116px;
+            border-radius: 80px;
+            border: none;
+            color: #ffffff;
+            background-color: #3275d9;
+            transition: 0.3s;
+            cursor: pointer;
+            font-family: "Intro";
+        }
+
+        .iwannalearn:hover {
+            background-color: #2964be;
+        }
+
+        .circle_blue_img {
+            max-width: 37.5rem;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <header class="mainfirst">
+            <img src="https://pokolenie.kg/img/logo.svg" class="header__logo">
+
+            <ul id="link">
+                <li>
+                    <a href="#" class="links">О нас</a>
+                </li>
+
+                <li>
+                    <a href="#" class="links">Программы</a>
+                </li>
+
+                <li>
+                    <a href="#" class="links">Обучение</a>
+                </li>
+
+                <li>
+                    <a href="#" class="links">Партнеры</a>
+                </li>
+
+                <li>
+                    <a href="#" class="links">Контакты</a>
+                </li>
+            </ul>
+
+            <a href="https://pokolenie.kg" class="login">Вход</a>
+        </header>
+
+        <div class="afterheader">
+            <div class="left">
+                <h1 class="h1">
+                    ПРОГРАММИРОВАНИЕ
+                    <br>
+                    <span class="programmingforkids">ДЛЯ ДЕТЕЙ</span>
+                </h1>
+
+                <p class="courses">Наши курсы подходят для детей любого возраста и уровня <br> подготовки, и помогают им
+                    освоить навыки, которые пригодятся <br> им в будущем, независимо от выбранной профессии. </p>
+
+                <p class="twoinweek">2 РАЗА В НЕДЕЛЮ</p>
+
+                <a href="tel:+996555568000" class="iwannalearn">ХОЧУ УЧИТЬСЯ!</a>
+            </div>
+            <div class="right">
+                <img src="img-blue.png" class="circle_blue_img">
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
